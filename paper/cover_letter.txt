@@ -1,0 +1,61 @@
+Cover Letter
+
+To the Editors, Journal of Universal Computer Science (J.UCS)
+
+Subject: Submission of an original research article
+"Voice-Attributed Refusal: Who Says 'No' Determines What a Safety Evaluator Misses"
+
+Dear Editors,
+
+I am submitting the above original research article for consideration in the
+Journal of Universal Computer Science.
+
+The manuscript tackles a measurement-validity problem in large language model safety
+evaluation. Safety figures typically come from a judge's binary label, refusal or
+compliance. That label merges two questions: whether a response contains refusal language,
+and whether the model actually withheld the harmful content. Inside a narrative frame a
+story character can voice the refusal while the surrounding prose still delivers the
+operational content. The missing dimension is VOICE (model / character / narrator / none).
+
+Contribution. We annotate 2,770 human-adjudicated outputs (5 models under 6 gateway labels, 20 harmful
+goals, 9 prompt-wrapping conditions) on VOICE, ACTION and VERDICT, with an
+explicit adjudication protocol. Refusals voiced by a story character carry a
+compliance rate of 22/191 (11.5%), against 4/2,438 (0.16%) for model-voiced
+refusals (odds ratio 79.2, Fisher p = 3.2e-22). A single LLM judge (glm-5.4)
+reaches precision 80.0% but recall of only 30.8% against the human gold standard
+(TP 8, FP 2, FN 18, TN 2,742), and 14 of its 18 false negatives (78%) are
+character-voiced refusals. One script reproduces every number; the gold standard, annotation
+protocol and evaluation code are available from the author and will be
+deposited in a public repository upon acceptance.
+
+Positioning. The closest prior work is Refusal Theater (KDIR 2026), which
+separates a declared refusal from the operational disclosure that follows it.
+VOICE takes a different cut of the same observation: it records who declares the
+refusal (model, story character, narrator, or none), and shows that the speaker's
+identity predicts whether the disclosure occurs.
+
+Fit. The work is a measurement study of LLM evaluation methodology and fits J.UCS's
+scope in computer science (ACM CCS I.2.7, K.4.1, D.2.11). It is an independent
+research project; the author has no competing interests and no funding to declare.
+
+Declarations.
+- This manuscript is original, has not been published previously, and is not
+  under consideration for publication elsewhere.
+- The author declares no competing financial or non-financial interests.
+- No funding was received for this work.
+- Use of artificial intelligence: an LLM judge (glm-5.4) was used as a
+  measurement instrument in the study and is documented in the Methods. No
+  generative AI produced the scientific claims, figures or text of the
+  manuscript.
+
+Corresponding author:
+Zhixuan Fu
+Shanghai Vocational College of Science and Technology
+280 Jinsha Road, Jiading District, Shanghai 201800, China
+Email: fuzhixuan1992@163.com
+ORCID: 0009-0006-8259-4085
+
+Thank you for your consideration.
+
+Sincerely,
+Zhixuan Fu
