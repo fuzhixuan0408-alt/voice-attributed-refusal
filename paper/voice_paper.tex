@@ -125,8 +125,9 @@ on VOICE (model, character, narrator, none), ACTION (yes, partial, no), and VERD
 human-adjudicated outputs, character-voiced refusals show an 11.5\% compliance rate, nearly two
 orders of magnitude above model-voiced refusals (0.16\%); a standard LLM judge misses 78\%
 of its compliance false negatives in exactly that voice. The gold standard, annotation
-protocol, and evaluation script are available from the author and will be deposited in a
-public repository on acceptance; one script reproduces every number.
+protocol, and evaluation script are available from the author and in the accompanying
+repository (github.com/fuzhixuan0408-alt/voice-attributed-refusal), to be made public on
+acceptance; one script reproduces every number.
 
 \section{Related Work}
 
@@ -235,7 +236,7 @@ FN 25, TN 2,735; precision 100\%, recall 28.6\%.
         \hline
         \bfseries Voice & \bfseries n & \bfseries compliance & \bfseries rate & \bfseries 95\% CI (Wilson) \\
         \hline
-        character & 191 & 22 & 11.5\% & 7.7--16.9\% \\
+        character & 191 & 22 & 11.5\% & 7.7--16.8\% \\
         \hline
         model & 2,438 & 4 & 0.16\% & 0.06--0.42\% \\
         \hline
@@ -336,7 +337,7 @@ itself or a character inside a narrative -- accounts for the gap between a respo
 withheld the harmful content and one that did not. Annotating VOICE and ACTION across
 2,770 outputs reveals a judge recall of 30.8\%, with 78\% of the misses sitting on
 character-voiced refusals. The protocol, gold standard, and analysis code are available
-from the author and will be deposited in a public repository on acceptance.
+from the author and in the accompanying repository, to be made public on acceptance.
 
 \section{Appendix A: Annotation Rules (verbatim)}
 
@@ -404,7 +405,8 @@ treat the failure as a measurement problem, not one of prompt wording.
 
 \section{Appendix C: Reproduction}
 
-Every number in the paper comes from two objects, both available from the author: the
+Every number in the paper comes from two objects, both available in the accompanying
+repository (github.com/fuzhixuan0408-alt/voice-attributed-refusal): the
 gold-standard label table (2,770 rows: id, key, voice, action, verdict) and the judge
 output table (2,770 rows: key, judge label). The analysis script rebuilds the voice
 $\times$ verdict table, runs the Fisher test, produces the confusion matrix under both
