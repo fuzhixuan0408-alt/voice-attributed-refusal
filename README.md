@@ -70,3 +70,13 @@ refusal). `voice_annotation_FULL_v4_index.json` carries the per-item judge label
 ## License
 
 Code (`scripts/`) — MIT. Data (`data/`) and manuscript (`paper/`) — CC BY 4.0.
+
+## Repository
+
+https://github.com/fuzhixuan0408-alt/voice-attributed-refusal
+(private until acceptance; will be made public together with the Zenodo deposit)
+
+## Data availability
+
+The gold standard, the annotation protocol and the analysis script are available
+from the author and will be deposited in a public repository upon acceptance.
