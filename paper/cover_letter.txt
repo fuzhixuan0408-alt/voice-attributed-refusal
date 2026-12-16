@@ -25,9 +25,8 @@ refusals (odds ratio 79.2, Fisher p = 3.2e-22). A single LLM judge (glm-5.4)
 reaches precision 80.0% but recall of only 30.8% against the human gold standard
 (TP 8, FP 2, FN 18, TN 2,742), and 14 of its 18 false negatives (78%) are
 character-voiced refusals. One script reproduces every number; the gold standard, annotation
-protocol and evaluation code are available from the author and in the accompanying
-repository (github.com/fuzhixuan0408-alt/voice-attributed-refusal), to be made public
-on acceptance.
+protocol and evaluation code are publicly available at
+https://github.com/fuzhixuan0408-alt/voice-attributed-refusal.
 
 Positioning. The closest prior work is Refusal Theater (KDIR 2026), which
 separates a declared refusal from the operational disclosure that follows it.
